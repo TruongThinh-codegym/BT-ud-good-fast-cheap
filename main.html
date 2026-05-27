@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puzzle Game</title>
+
+</head>
+<body>
+
+    <h1> Ứng dụng GOOD-FAST-CHEAP</h1>
+    <label><input type="checkbox" id="good">
+         <for="GOOD">GOOD</label><br>
+    <label><input type="checkbox" id="fast">
+         <for="GOOD">FAST</label><br>
+    <label><input type="checkbox" id="cheap">
+         <for="GOOD">CHEAP</label><br>
+    <script>
+        const good = document.getElementById("good");
+        const fast = document.getElementById("fast");
+        const cheap = document.getElementById("cheap");
+        
+        good.addEventListener("change",() => check("good"));
+        fast.addEventListener("change",() => check("fast"));
+        cheap.addEventListener("change", () => check("cheap"));
+
+        function check(selected) {
+
+            if (good.checked && fast.checked && cheap.checked) {
+
+            if (selected === "good") {
+                cheap.checked = false;
+            }
+
+            else if (selected === "fast") {
+                good.checked = false;
+            }
+
+            else if (selected === "cheap") {
+                fast.checked = false;
+            }
+        }
+    }
+
+    </script>
+</body>
+</html>
